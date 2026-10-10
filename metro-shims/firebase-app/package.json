@@ -1,0 +1,7 @@
+{
+  "name": "firebase-app-metro-shim",
+  "version": "1.0.0",
+  "main": "index.js",
+  "react-native": "index.js",
+  "browser": "index.web.js"
+}
