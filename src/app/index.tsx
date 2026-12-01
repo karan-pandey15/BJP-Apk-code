@@ -1,34 +1,34 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import {
-    Animated,
-    BackHandler,
-    Image,
-    Keyboard,
-    StyleSheet,
-    Text,
-    View,
+  Animated,
+  BackHandler,
+  Image,
+  Keyboard,
+  StyleSheet,
+  Text,
+  View,
 } from 'react-native';
 
 import { fetchCurrentUser } from '@/api/auth';
 import { useBackendContent } from '@/api/use-backend-content';
 import { clearAuthSession, getAuthSession, profileFromUser, saveMeResponse } from '@/auth/session';
 import {
-    CreatePostScreen,
-    type ProfileData,
-    ProfileScreen,
-    SettingsScreen,
+  CreatePostScreen,
+  type ProfileData,
+  ProfileScreen,
+  SettingsScreen,
 } from '@/components/account-flow';
 import { AIGeneratedPosterScreen } from '@/components/ai-poster-screen';
 import { AIGeneratedVideoScreen } from '@/components/ai-video-screen';
 import {
-    DownloadsScreen,
-    type EditedPost,
-    LeaderGalleryScreen,
-    type LeaderItem,
-    PostEditorScreen,
-    PreviewShareScreen,
-    TemplateEditorScreen,
+  DownloadsScreen,
+  type EditedPost,
+  LeaderGalleryScreen,
+  type LeaderItem,
+  PostEditorScreen,
+  PreviewShareScreen,
+  TemplateEditorScreen,
 } from '@/components/editor-flow';
 import { HomeScreen as FigmaHomeScreen } from '@/components/home-screen';
 import { LoginScreen as PhoneLoginScreen, OtpScreen as PhoneOtpScreen } from '@/components/login-flow';
@@ -38,11 +38,11 @@ import { ScreenFrame } from '@/components/screen-frame';
 import { SearchTemplatesScreen } from '@/components/search-templates-screen';
 import { SubscriptionScreen } from '@/components/subscription-screen';
 import {
-    CategoriesScreen,
-    type TemplateCategory,
-    type TemplateItem,
-    TemplatePreviewScreen,
-    TemplatesScreen,
+  CategoriesScreen,
+  type TemplateCategory,
+  type TemplateItem,
+  TemplatePreviewScreen,
+  TemplatesScreen,
 } from '@/components/template-flow';
 import { VideoEditingScreen } from '@/components/video-editing-screen';
 import { VideoEditorScreen } from '@/components/video-editor-screen';
@@ -114,7 +114,7 @@ function FirstSplash() {
         />
       </View>
 
-      <Text style={styles.splashTitle}>BJP Karyakarta</Text>
+      <Text style={styles.splashTitle}>Pracharpost</Text>
 
       {/* Crowd silhouette — Figma 9:43 at y 654 */}
       <Image

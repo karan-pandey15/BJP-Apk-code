@@ -7,7 +7,6 @@ import {
   FlatList,
   Image,
   Keyboard,
-  type KeyboardEvent,
   NativeScrollEvent,
   NativeSyntheticEvent,
   Platform,
@@ -19,6 +18,7 @@ import {
   TextInput,
   useWindowDimensions,
   View,
+  type KeyboardEvent,
   type ListRenderItemInfo,
 } from 'react-native';
 
@@ -29,10 +29,10 @@ import {
   type TemplateCategory,
   type TemplateItem,
 } from '@/components/template-flow';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useNetwork } from '@/context/NetworkContext';
 import { useLanguage } from '@/i18n/LanguageContext';
 import type { TranslationKey } from '@/i18n/translations';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 const W = 393;
 const PAGE_HEIGHT = 2520;
@@ -98,28 +98,28 @@ const TESTIMONIALS = [
   {
     id: '1',
     name: 'Bhupendra Singh',
-    role: 'BJP Karyakarta | Surat, Gujarat',
+    role: ' Karyakarta | Surat, Gujarat',
     quote:
       'This application has completely transformed the way I create social media posts. Earlier, designing festival greetings, birthday wishes, campaign creatives, and government scheme posts used to take a lot of time. With this app, I can create professional-looking posts in just a few minutes.',
   },
   {
     id: '2',
     name: 'Hardik Patel',
-    role: 'BJP Karyakarta | Gandhinagar, Gujarat',
+    role: ' Karyakarta | Gandhinagar, Gujarat',
     quote:
       'Creating campaign posts used to take hours. Now I pick a template, add my photo and text, and share on WhatsApp in minutes. My team uses this every day for events and festivals.',
   },
   {
     id: '3',
     name: 'Priya Sharma',
-    role: 'BJP Karyakarta | Jaipur, Rajasthan',
+    role: ' Karyakarta | Jaipur, Rajasthan',
     quote:
       'The Gujarati and Hindi fonts make our posts look authentic. Leaders, stickers, and HD download quality are excellent. Highly recommended for every karyakarta.',
   },
   {
     id: '4',
     name: 'Ramesh Yadav',
-    role: 'BJP Karyakarta | Lucknow, UP',
+    role: ' Karyakarta | Lucknow, UP',
     quote:
       'From birthday wishes to government scheme posts, everything is ready. Editing is simple even for first-time users. Our karyakartas create posts without any designer help.',
   },
@@ -192,7 +192,7 @@ function HomeHeader({
       <View style={[styles.headerBar, { top: topInset }]}>
         <View style={styles.headerBrand}>
           <BrandLogo small />
-          <Text style={styles.headerTitle}>BJP Karyakarta</Text>
+          <Text style={styles.headerTitle}>Pracharpost</Text>
         </View>
         <View style={styles.headerIcons}>
           <Pressable
@@ -708,20 +708,20 @@ function Categories({
   const cards =
     templates.length > 0
       ? [
-          ...buildCategoryCards(templates).slice(0, 5),
-          {
-            category: 'All' as const,
-            title: t('all_templates', 'All Templates'),
-            image: templates[0]?.image ?? require('../../assets/images/home/all-templates.png'),
-            kind: 'image' as const,
-          },
-        ]
+        ...buildCategoryCards(templates).slice(0, 5),
+        {
+          category: 'All' as const,
+          title: t('all_templates', 'All Templates'),
+          image: templates[0]?.image ?? require('../../assets/images/home/all-templates.png'),
+          kind: 'image' as const,
+        },
+      ]
       : categoriesFallback.map((item) => ({
-          category: (item.label === 'All Templates' ? 'All' : item.label) as TemplateCategory | 'All',
-          title: getCategoryLabel(item.label),
-          image: item.image,
-          kind: item.kind,
-        }));
+        category: (item.label === 'All Templates' ? 'All' : item.label) as TemplateCategory | 'All',
+        title: getCategoryLabel(item.label),
+        image: item.image,
+        kind: item.kind,
+      }));
 
   return (
     <>
@@ -1048,7 +1048,7 @@ function Newsletter({
     setIsSubscribed(true);
     Alert.alert(
       t('success', 'Success'),
-      'Thank you for subscribing to BJP Karyakarta newsletter! You will receive weekly templates and updates directly in your inbox.',
+      'Thank you for subscribing to Pracharpost newsletter! You will receive weekly templates and updates directly in your inbox.',
     );
     setEmail('');
   };

@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "BJP Karyakarta",
+    "name": "Pracharpost",
     "slug": "bjp",
-    "version": "1.0.0",
+    "version": "4.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/pracharpost-icon.png",
     "scheme": "bjp-karyakarta",
@@ -46,8 +46,8 @@
       [
         "expo-media-library",
         {
-          "photosPermission": "Allow BJP Karyakarta to access your photos and videos.",
-          "savePhotosPermission": "Allow BJP Karyakarta to save edited posts and videos to your gallery.",
+          "photosPermission": "Allow Pracharpost to access your photos and videos.",
+          "savePhotosPermission": "Allow Pracharpost to save edited posts and videos to your gallery.",
           "granularPermissions": [
             "photo",
             "video"
@@ -57,7 +57,7 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "Allow BJP Karyakarta to select a photo for your post.",
+          "photosPermission": "Allow Pracharpost to select a photo for your post.",
           "cameraPermission": false,
           "microphonePermission": false
         }

@@ -75,10 +75,10 @@ function BackHeader({ title, onBack, search = false }: { title: string; onBack: 
 }
 
 export { CanvaPostEditorScreen as PostEditorScreen } from '@/editor/CanvaPostEditorScreen';
-export { TemplateEditorScreen } from '@/editor/TemplateEditorScreen';
+export type { CanvasSizeId, CreateTemplateParams } from '@/editor/canvas-sizes';
 export { ChooseCanvasSizeModal } from '@/editor/ChooseCanvasSizeModal';
-export type { CreateTemplateParams, CanvasSizeId } from '@/editor/canvas-sizes';
-export { STORAGE_KEY as EDITOR_STORAGE_KEY, clearEditorDraft } from '@/editor/store';
+export { clearEditorDraft, STORAGE_KEY as EDITOR_STORAGE_KEY } from '@/editor/store';
+export { TemplateEditorScreen } from '@/editor/TemplateEditorScreen';
 
 export function LeaderGalleryScreen({
   selected,
@@ -158,8 +158,8 @@ export function PreviewShareScreen({
           Alert.alert(
             'Gallery permission required',
             isVideo
-              ? 'Allow video access in Settings so BJP Karyakarta can save videos to your gallery.'
-              : 'Allow photo access in Settings so BJP Karyakarta can save posts to your gallery.',
+              ? 'Allow video access in Settings so Pracharpost can save videos to your gallery.'
+              : 'Allow photo access in Settings so Pracharpost can save posts to your gallery.',
           );
           return;
         }

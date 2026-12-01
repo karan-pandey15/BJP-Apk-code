@@ -177,7 +177,7 @@ function EditorChrome(props: ScreenProps) {
       if (!saved) {
         Alert.alert(
           'Gallery permission required',
-          'Allow photo access in Settings so BJP Karyakarta can save posts to your gallery.',
+          'Allow photo access in Settings so Pracharpost can save posts to your gallery.',
         );
         return;
       }

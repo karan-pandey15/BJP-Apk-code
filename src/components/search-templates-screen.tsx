@@ -11,15 +11,15 @@ import {
 } from 'react-native';
 
 import { ScreenFrame } from '@/components/screen-frame';
-import { useLanguage } from '@/i18n/LanguageContext';
 import {
   BottomNav,
   formatCategoryLabel,
+  templateItems,
   uniqueTemplateCategories,
   type TemplateCategory,
   type TemplateItem,
-  templateItems,
 } from '@/components/template-flow';
+import { useLanguage } from '@/i18n/LanguageContext';
 
 const W = 393;
 const BG = '#FCFBFA';
@@ -99,7 +99,7 @@ export function SearchTemplatesScreen({
       <View style={styles.headerLogo} pointerEvents="none">
         <BrandLogo />
       </View>
-      <Text style={styles.headerTitle}>BJP Karyakarta</Text>
+      <Text style={styles.headerTitle}>Pracharpost</Text>
 
       <View style={styles.headerIcons}>
         <Pressable
